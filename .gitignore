@@ -1,0 +1,13 @@
+# Python
+venv/
+__pycache__/
+
+# Node
+node_modules/
+build/
+
+# Env
+.env
+
+# OS
+.DS_Store
